@@ -1,0 +1,22 @@
+{
+  "use_stdin": true,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_to_stdout": true,
+  "pp_declars": [
+    "Interaction.main",
+    "Interaction.arity",
+    "Interaction.response_beta",
+    "Interaction.named_stack",
+    "Interaction.named_identity",
+    "Interaction.three_tests",
+    "Interaction.Infinitary.representation"
+  ],
+  "print_success_message": true
+}

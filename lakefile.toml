@@ -1,0 +1,5 @@
+name = "interaction"
+defaultTargets = ["Interaction"]
+
+[[lean_lib]]
+name = "Interaction"
